@@ -1,1 +1,1 @@
-Juste a test
+Déclencher une fonction Azure avec un événement GitHub
