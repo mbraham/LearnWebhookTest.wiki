@@ -1,0 +1,1 @@
+Dans cet exercice, vous allez mettre à jour votre fonction en vue d’analyser des informations provenant de la charge utile du webhook GitHub, puis vous allez afficher les résultats.
